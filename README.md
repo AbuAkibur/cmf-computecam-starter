@@ -4,12 +4,11 @@ GitHub-ready Android Camera2 + computational burst-HDR starter skeleton for prob
 
 ## Push to GitHub
 ```bash
-unzip cmf-computecam-starter.zip -d cmf-computecam
-cd cmf-computecam
-git init
+unzip cmf-computecam-github-ready.zip -d cmf-computecam-github-ready
+cd cmf-computecam-github-ready
+git init -b main
 git add .
-git commit -m "chore: initial Camera2 lens probe and burst-HDR skeleton"
-git branch -M main
-git remote add origin <YOUR_REPO_URL>
-git push -u origin main
+git commit -m "chore: Camera2 lens probe, burst-HDR skeleton, and CI workflow"
+git remote add origin https://github.com/AbuAkibur/cmf-computecam-starter.git
+git push -u origin main --force
 ```
